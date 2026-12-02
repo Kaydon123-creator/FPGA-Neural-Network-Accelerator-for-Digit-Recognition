@@ -1,0 +1,21 @@
+# Downloaded dataset and generated files
+data/
+build/
+
+# Vivado / Vitis outputs
+*.jou
+*.log
+*.str
+.Xil/
+vivado/.Xil/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Simulators
+work/
+
+# OS
+.DS_Store
