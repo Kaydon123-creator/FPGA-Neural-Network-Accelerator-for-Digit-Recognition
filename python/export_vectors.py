@@ -35,7 +35,7 @@ def write_mac_vectors(model, images):
 
 
 def main():
-    model = reference.load_model(ROOT / "build" / "model_int8.npz")
+    model = reference.load_model(ROOT / "model" / "mnist_int8.npz")
     images, labels = mnist.load("test")
     VECTOR_DIR.mkdir(parents=True, exist_ok=True)
 

@@ -11,7 +11,7 @@ Rescaling by a power of two (a simple bit shift) avoids any multiplier in the
 requantization step. SHIFT is chosen on held-out training images.
 
 Outputs:
-    build/model_int8.npz   integer model used by reference.py and the PYNQ driver
+    model/mnist_int8.npz   integer model used by reference.py and the PYNQ driver
     hls/weights.h          the same weights as C++ constants for the accelerator
 """
 
@@ -25,7 +25,7 @@ from train import forward
 
 ROOT = Path(__file__).resolve().parent.parent
 FLOAT_MODEL = ROOT / "build" / "model_float.npz"
-INT8_MODEL = ROOT / "build" / "model_int8.npz"
+INT8_MODEL = ROOT / "model" / "mnist_int8.npz"
 HEADER = ROOT / "hls" / "weights.h"
 INPUT_SCALE = 1 / 255
 
